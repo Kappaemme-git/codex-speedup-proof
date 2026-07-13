@@ -1,0 +1,37 @@
+{
+  "name": "codex-speedup-proof",
+  "version": "0.1.0",
+  "description": "A Codex skill that safely optimizes code and proves the result with repeatable before-and-after benchmarks.",
+  "license": "MIT",
+  "author": "Francesco Mistero",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/codex-speedup-proof.git"
+  },
+  "homepage": "https://github.com/Kappaemme-git/codex-speedup-proof#readme",
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/codex-speedup-proof/issues"
+  },
+  "bin": {
+    "codex-speedup-proof": "scripts/install.js"
+  },
+  "files": [
+    "speedup-proof",
+    "scripts/install.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "codex",
+    "skill",
+    "performance",
+    "benchmark",
+    "optimization",
+    "profiling",
+    "refactoring",
+    "developer-tools"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

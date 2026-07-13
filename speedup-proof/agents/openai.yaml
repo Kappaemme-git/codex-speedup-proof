@@ -1,0 +1,4 @@
+interface:
+  display_name: "Speedup Proof"
+  short_description: "Make code faster and prove the result"
+  default_prompt: "Use $speedup-proof to safely optimize this code and prove the result with repeatable before-and-after benchmarks."

@@ -1,4 +1,4 @@
 interface:
   display_name: "Speedup Proof"
-  short_description: "Make code faster and prove the result"
-  default_prompt: "Use $speedup-proof to safely optimize this code and prove the result with repeatable before-and-after benchmarks."
+  short_description: "Propose, approve, and prove safe speedups"
+  default_prompt: "Use $speedup-proof to inspect this code, propose one safe speedup, and wait for my explicit approval before modifying any project files."

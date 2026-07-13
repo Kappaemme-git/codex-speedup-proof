@@ -1,7 +1,7 @@
 {
   "name": "codex-speedup-proof",
-  "version": "0.1.0",
-  "description": "A Codex skill that safely optimizes code and proves the result with repeatable before-and-after benchmarks.",
+  "version": "0.1.1",
+  "description": "A consent-first Codex skill that proposes safe code speedups and proves approved changes with repeatable benchmarks.",
   "license": "MIT",
   "author": "Francesco Mistero",
   "repository": {

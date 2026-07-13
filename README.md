@@ -1,12 +1,14 @@
 # Codex Speedup Proof
 
-A Codex skill that finds a software performance hotspot, applies one focused safe optimization, and proves whether it worked with repeatable before-and-after benchmarks.
+A Codex skill that finds a software performance hotspot, proposes one focused optimization, waits for explicit approval, and then proves whether the approved change worked with repeatable before-and-after benchmarks.
 
 Unlike a static complexity report, Speedup Proof does not claim that code is faster because it looks better. It measures the same realistic workload before and after, runs correctness checks, accounts for benchmark noise, and returns one honest verdict: `PROVEN`, `INCONCLUSIVE`, or `REGRESSION`.
 
 ## What it does
 
 - Finds and ranks likely performance hotspots
+- Shows the exact files, transformation, benchmark, tests, and risk before editing
+- Requires explicit user approval for the displayed proposal
 - Creates or reuses a representative benchmark
 - Captures median, p95, range, and variability
 - Applies one attributable optimization at a time
@@ -35,7 +37,7 @@ Restart Codex after installation.
 Find, optimize, and prove a safe speedup:
 
 ```text
-Use $speedup-proof to find the slowest safe hotspot in this codebase, optimize it, run the relevant tests, and prove the result with a before-and-after benchmark.
+Use $speedup-proof to find the slowest safe hotspot in this codebase, propose one optimization, and wait for my approval before changing files. After approval, run the relevant tests and prove the result with a before-and-after benchmark.
 ```
 
 Analyze without changing code:
@@ -49,6 +51,19 @@ Investigate a regression:
 ```text
 Use $speedup-proof in regression mode to compare this branch with main using the same workload and identify what became slower.
 ```
+
+## Approval gate
+
+Calling `$speedup-proof` authorizes read-only inspection only. Before changing project files, creating a benchmark harness, installing dependencies, or generating artifacts, the skill must show:
+
+1. The hotspot and supporting evidence
+2. Every file it plans to change or create
+3. The exact transformation
+4. Behavior that must remain identical
+5. The benchmark and test plan
+6. The main risk
+
+It then stops and asks for explicit approval. Approval covers only that one proposal; a different or additional optimization requires a new approval.
 
 ## Evidence rules
 

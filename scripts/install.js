@@ -80,7 +80,7 @@ function main() {
   console.log(`Location: ${destination}`);
   console.log("");
   console.log("Restart Codex, then run:");
-  console.log("  Use $speedup-proof to optimize the slowest safe hotspot and prove the result.");
+  console.log("  Use $speedup-proof to propose one safe speedup and wait for approval before editing.");
 }
 
 try {
